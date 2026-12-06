@@ -1,0 +1,39 @@
+# Flutter / Dart build and tool caches
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.lock.bak
+
+# IDE and local settings
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.metadata
+local.properties
+
+# Secrets and signing keys
+.env
+.env*.local
+*.jks
+*.keystore
+*.p8
+*.p12
+*.pem
+*.key
+key.properties
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+~$*
+
+# macOS
+.DS_Store
+__MACOSX/
